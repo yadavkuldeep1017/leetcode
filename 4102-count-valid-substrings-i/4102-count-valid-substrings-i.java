@@ -3,7 +3,6 @@ class Solution {
         long ans = 0;
         int n = s.length();
         int start = 0;
-        char[] ch = s.toCharArray();
         for(int i = 0; i < n; i++){
             if(i > 1 && s.substring(i - 2, i + 1).equals("abc")){
                 start = i - 1;
