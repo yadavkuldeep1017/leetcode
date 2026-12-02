@@ -58,6 +58,7 @@ Leetcode problems solved by me...
 | [3612-process-string-with-special-operations-i](https://github.com/yadavkuldeep1017/leetcode/tree/main/3612-process-string-with-special-operations-i/) | Medium |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/yadavkuldeep1017/leetcode/tree/main/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii/) | Medium |
 | [4021-minimum-operations-to-make-a-rotated-palindrome-i](https://github.com/yadavkuldeep1017/leetcode/tree/main/4021-minimum-operations-to-make-a-rotated-palindrome-i/) | Medium |
+| [4102-count-valid-substrings-i](https://github.com/yadavkuldeep1017/leetcode/tree/main/4102-count-valid-substrings-i/) | Medium |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -371,6 +372,7 @@ Leetcode problems solved by me...
 | ------- | ------- |
 | [3499-maximize-active-section-with-trade-i](https://github.com/yadavkuldeep1017/leetcode/tree/main/3499-maximize-active-section-with-trade-i/) | Medium |
 | [4021-minimum-operations-to-make-a-rotated-palindrome-i](https://github.com/yadavkuldeep1017/leetcode/tree/main/4021-minimum-operations-to-make-a-rotated-palindrome-i/) | Medium |
+| [4102-count-valid-substrings-i](https://github.com/yadavkuldeep1017/leetcode/tree/main/4102-count-valid-substrings-i/) | Medium |
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
