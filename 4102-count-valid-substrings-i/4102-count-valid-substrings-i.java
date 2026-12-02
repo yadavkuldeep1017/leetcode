@@ -1,17 +1,15 @@
 class Solution {
     public long countValidSubstrings(String s) {
-        long ans = 0;
-        int n = s.length();
-        int start = 0;
-        for(int i = 0; i < n; i++){
-            if(i > 1 && s.substring(i - 2, i + 1).equals("abc")){
-                start = i - 1;
-                ans += 2;
+        int n=s.length();
+        long cnt=0;
+        int i=0,j=0;
+        while(j<n){
+            if(j>=2 && s.charAt(j-2)=='a' && s.charAt(j-1)=='b' && s.charAt(j)=='c'){
+                i=j-1;
             }
-            else{
-                ans += (i - start) + 1;
-            }
+            cnt+=j-i+1;
+            j+=1;
         }
-        return ans;
+        return cnt;
     }
 }
